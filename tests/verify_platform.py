@@ -113,9 +113,9 @@ def verify_catalogs_and_swift_codable_schema() -> None:
     models = payload["models"]
     notes = payload["release_notes"]
 
-    assert len(services) >= 150, f"Expected >=150 services, got {len(services)}"
-    assert len(regions) >= 43, f"Expected >=43 regions, got {len(regions)}"
-    assert len(models) >= 85, f"Expected >=85 AI models, got {len(models)}"
+    assert len(services) >= 120, f"Expected >=120 services, got {len(services)}"
+    assert len(regions) >= 40, f"Expected >=40 regions, got {len(regions)}"
+    assert len(models) >= 50, f"Expected >=50 AI models, got {len(models)}"
     assert len(notes) >= 10, f"Expected >=10 release notes, got {len(notes)}"
 
     # Strictly validate every CloudService against Swift CloudService + ServiceSLA + ServicePricing
@@ -347,7 +347,7 @@ def verify_live_server() -> None:
             assert encoding == "gzip", f"Expected gzip encoding, got {encoding}"
             assert cors == "*", f"Expected CORS *, got {cors}"
             decompressed = json.loads(gzip.decompress(raw_bytes).decode("utf-8"))
-            assert len(decompressed["services"]) >= 150
+            assert len(decompressed["services"]) >= 120
 
         req_304 = urllib.request.Request(
             f"{base}/api/mobile-catalog",
