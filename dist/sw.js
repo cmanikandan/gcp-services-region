@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gcp-explorer-pwa-1796365629';
+const CACHE_NAME = 'gcp-explorer-pwa-1796482084';
 const PRECACHE_URLS = [
   './',
   './index.html',
