@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-05 14:48:03 UTC",
-    "generated_epoch": 1796482084,
+    "generated_at": "2026-12-06 14:46:20 UTC",
+    "generated_epoch": 1796568381,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 103.29,
+    "harvest_duration_seconds": 101.98,
     "fetcher_stats": {
       "network_requests": 224,
       "cache_hits": 0,
@@ -28,7 +28,7 @@
       "ai_models": 86,
       "ai_model_families": 12,
       "discovery_apis": 203,
-      "total_api_methods": 10507,
+      "total_api_methods": 10511,
       "edge_pops": 101,
       "cloud_cdn_pops": 75,
       "media_cdn_pops": 62,
@@ -19980,8 +19980,8 @@
           ],
           "title": "Agent Platform API",
           "documentation_link": "https://cloud.google.com/vertex-ai/",
-          "method_count": 1159,
-          "regional_method_count": 804,
+          "method_count": 1163,
+          "regional_method_count": 808,
           "resources": [
             "batchPredictionJobs",
             "customJobs",
@@ -20032,7 +20032,7 @@
         "language.googleapis.com",
         "aiplatform.googleapis.com"
       ],
-      "total_api_methods": 1164,
+      "total_api_methods": 1168,
       "resources": [
         "batchPredictionJobs",
         "customJobs",
@@ -20194,6 +20194,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20250,6 +20251,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20306,6 +20308,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20373,6 +20376,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20429,6 +20433,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20584,6 +20589,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20651,6 +20657,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20707,6 +20714,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -20838,8 +20846,8 @@
           ],
           "title": "Agent Platform API",
           "documentation_link": "https://cloud.google.com/vertex-ai/",
-          "method_count": 1159,
-          "regional_method_count": 804,
+          "method_count": 1163,
+          "regional_method_count": 808,
           "resources": [
             "batchPredictionJobs",
             "customJobs",
@@ -20890,7 +20898,7 @@
         "translate.googleapis.com",
         "aiplatform.googleapis.com"
       ],
-      "total_api_methods": 1210,
+      "total_api_methods": 1214,
       "resources": [
         "batchPredictionJobs",
         "customJobs",
@@ -21557,6 +21565,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -25509,22 +25518,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -25544,6 +25537,22 @@
             "rowAccessPolicies",
             "tabledata",
             "tables"
+          ]
+        },
+        {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
           ]
         },
         {
@@ -25580,8 +25589,8 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigqueryreservation.googleapis.com"
       ],
@@ -25984,94 +25993,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -26268,6 +26189,99 @@
             "cloud-platform.read-only"
           ],
           "isRegional": false
+        },
+        {
+          "id": "bigquery.models.patch",
+          "httpMethod": "PATCH",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.getServiceAccount",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/serviceAccount",
+          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.list",
+          "httpMethod": "GET",
+          "path": "projects",
+          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
+          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
         }
       ],
       "sla": {
@@ -26353,22 +26367,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -26388,6 +26386,22 @@
             "rowAccessPolicies",
             "tabledata",
             "tables"
+          ]
+        },
+        {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
           ]
         },
         {
@@ -26450,8 +26464,8 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigqueryreservation.googleapis.com",
         "storage.googleapis.com"
@@ -26866,94 +26880,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -27144,6 +27070,99 @@
           "httpMethod": "GET",
           "path": "projects/{projectsId}/datasets/{datasetsId}/models",
           "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.models.patch",
+          "httpMethod": "PATCH",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.getServiceAccount",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/serviceAccount",
+          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.list",
+          "httpMethod": "GET",
+          "path": "projects",
+          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
+          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
           "scopes": [
             "bigquery",
             "cloud-platform",
@@ -43061,22 +43080,6 @@
           ]
         },
         {
-          "name": "iamcredentials",
-          "service_endpoint": "iamcredentials.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "IAM Service Account Credentials API",
-          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
-          "method_count": 7,
-          "regional_method_count": 2,
-          "resources": [
-            "locations",
-            "projects"
-          ]
-        },
-        {
           "name": "iam",
           "service_endpoint": "iam.googleapis.com",
           "preferred_version": "v2",
@@ -43091,6 +43094,22 @@
           "regional_method_count": 0,
           "resources": [
             "policies"
+          ]
+        },
+        {
+          "name": "iamcredentials",
+          "service_endpoint": "iamcredentials.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "IAM Service Account Credentials API",
+          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
+          "method_count": 7,
+          "regional_method_count": 2,
+          "resources": [
+            "locations",
+            "projects"
           ]
         },
         {
@@ -43154,8 +43173,8 @@
         "agentidentitycredentials.googleapis.com",
         "agentidentity.googleapis.com",
         "ces.googleapis.com",
-        "iamcredentials.googleapis.com",
         "iam.googleapis.com",
+        "iamcredentials.googleapis.com",
         "policysimulator.googleapis.com",
         "policytroubleshooter.googleapis.com",
         "sts.googleapis.com"
@@ -69458,22 +69477,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -69493,6 +69496,22 @@
             "rowAccessPolicies",
             "tabledata",
             "tables"
+          ]
+        },
+        {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
           ]
         },
         {
@@ -69529,8 +69548,8 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigqueryreservation.googleapis.com"
       ],
@@ -69933,94 +69952,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -70211,6 +70142,99 @@
           "httpMethod": "GET",
           "path": "projects/{projectsId}/datasets/{datasetsId}/models",
           "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.models.patch",
+          "httpMethod": "PATCH",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.getServiceAccount",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/serviceAccount",
+          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.projects.list",
+          "httpMethod": "GET",
+          "path": "projects",
+          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
+          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
+          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.routines.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
+          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
           "scopes": [
             "bigquery",
             "cloud-platform",
@@ -73018,8 +73042,8 @@
           ],
           "title": "Agent Platform API",
           "documentation_link": "https://cloud.google.com/vertex-ai/",
-          "method_count": 1159,
-          "regional_method_count": 804,
+          "method_count": 1163,
+          "regional_method_count": 808,
           "resources": [
             "batchPredictionJobs",
             "customJobs",
@@ -73088,7 +73112,7 @@
         "aiplatform.googleapis.com",
         "discoveryengine.googleapis.com"
       ],
-      "total_api_methods": 1437,
+      "total_api_methods": 1441,
       "resources": [
         "batchPredictionJobs",
         "billingAccounts",
@@ -73195,6 +73219,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73251,6 +73276,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73307,6 +73333,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73374,6 +73401,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73430,6 +73458,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73585,6 +73614,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73652,6 +73682,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -73708,6 +73739,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -108609,8 +108641,8 @@
         "tuningJobs",
         "v1"
       ],
-      "method_count": 1159,
-      "regional_method_count": 804,
+      "method_count": 1163,
+      "regional_method_count": 808,
       "methods": [
         {
           "id": "aiplatform.batchPredictionJobs.create",
@@ -108672,6 +108704,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -108728,6 +108761,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -108784,6 +108818,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -108851,6 +108886,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -108907,6 +108943,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109062,6 +109099,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109129,6 +109167,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109185,6 +109224,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109297,6 +109337,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109400,6 +109441,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109445,6 +109487,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -109490,6 +109533,7 @@
             "aiplatform",
             "cloud-platform",
             "discoveryengine.assist.readwrite",
+            "discoveryengine.readwrite",
             "discoveryengine.serving.readwrite"
           ],
           "isRegional": false
@@ -120450,7 +120494,7 @@
           "id": "bigtableadmin.projects.instances.tables.generateConsistencyToken",
           "httpMethod": "POST",
           "path": "v2/projects/{projectsId}/instances/{instancesId}/tables/{tablesId}:generateConsistencyToken",
-          "description": "Generates a consistency token for a Table, which can be used in CheckConsistency to check whether mutations to the table that finished before this call started have been replicated. The tokens will be available for 90...",
+          "description": "Generates a consistency token for a Table, which can be used in CheckConsistency to check whether mutations to the table that finished before this call started have been replicated. The tokens will be available for 30...",
           "scopes": [
             "bigtable.admin",
             "bigtable.admin.table",
