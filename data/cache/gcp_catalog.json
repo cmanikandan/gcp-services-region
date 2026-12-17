@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-16 16:23:36 UTC",
-    "generated_epoch": 1797438217,
+    "generated_at": "2026-12-17 11:59:37 UTC",
+    "generated_epoch": 1797508777,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 106.55,
+    "harvest_duration_seconds": 103.86,
     "fetcher_stats": {
       "network_requests": 225,
       "cache_hits": 0,
@@ -28,7 +28,7 @@
       "ai_models": 90,
       "ai_model_families": 12,
       "discovery_apis": 204,
-      "total_api_methods": 10563,
+      "total_api_methods": 10571,
       "edge_pops": 101,
       "cloud_cdn_pops": 75,
       "media_cdn_pops": 62,
@@ -17044,8 +17044,8 @@
           ],
           "title": "Apigee API",
           "documentation_link": "https://cloud.google.com/apigee-api-management/",
-          "method_count": 374,
-          "regional_method_count": 0,
+          "method_count": 380,
+          "regional_method_count": 6,
           "resources": [
             "hybrid",
             "organizations",
@@ -17088,7 +17088,7 @@
         "apihub.googleapis.com",
         "apim.googleapis.com"
       ],
-      "total_api_methods": 498,
+      "total_api_methods": 504,
       "resources": [
         "hybrid",
         "organizations",
@@ -43125,22 +43125,6 @@
           ]
         },
         {
-          "name": "iamcredentials",
-          "service_endpoint": "iamcredentials.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "IAM Service Account Credentials API",
-          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
-          "method_count": 7,
-          "regional_method_count": 2,
-          "resources": [
-            "locations",
-            "projects"
-          ]
-        },
-        {
           "name": "iam",
           "service_endpoint": "iam.googleapis.com",
           "preferred_version": "v2",
@@ -43155,6 +43139,22 @@
           "regional_method_count": 0,
           "resources": [
             "policies"
+          ]
+        },
+        {
+          "name": "iamcredentials",
+          "service_endpoint": "iamcredentials.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "IAM Service Account Credentials API",
+          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
+          "method_count": 7,
+          "regional_method_count": 2,
+          "resources": [
+            "locations",
+            "projects"
           ]
         },
         {
@@ -43218,8 +43218,8 @@
         "agentidentitycredentials.googleapis.com",
         "agentidentity.googleapis.com",
         "ces.googleapis.com",
-        "iamcredentials.googleapis.com",
         "iam.googleapis.com",
+        "iamcredentials.googleapis.com",
         "policytroubleshooter.googleapis.com",
         "policysimulator.googleapis.com",
         "sts.googleapis.com"
@@ -81714,8 +81714,8 @@
           ],
           "title": "Cloud Dataplex API",
           "documentation_link": "https://cloud.google.com/dataplex/docs",
-          "method_count": 212,
-          "regional_method_count": 211,
+          "method_count": 214,
+          "regional_method_count": 213,
           "resources": [
             "organizations",
             "projects"
@@ -81725,7 +81725,7 @@
       "api_names": [
         "dataplex.googleapis.com"
       ],
-      "total_api_methods": 212,
+      "total_api_methods": 214,
       "resources": [
         "organizations",
         "projects"
@@ -105380,8 +105380,8 @@
       "endpoint_scope": "Global"
     },
     {
-      "name": "Gemini 3 Pro Image",
-      "model_name": "Gemini 3 Pro Image",
+      "name": "Gemini 3 Pro Image (Nano Banana Pro)",
+      "model_name": "Gemini 3 Pro Image (Nano Banana Pro)",
       "model_id": "gemini-3-pro-image",
       "family": "Gemini models",
       "modality": "Image Generation",
@@ -105425,8 +105425,8 @@
       "endpoint_scope": "Global"
     },
     {
-      "name": "Gemini 3.1 Flash Image",
-      "model_name": "Gemini 3.1 Flash Image",
+      "name": "Gemini 3.1 Flash Image (Nano Banana 2)",
+      "model_name": "Gemini 3.1 Flash Image (Nano Banana 2)",
       "model_id": "gemini-3.1-flash-image",
       "family": "Gemini models",
       "modality": "Image Generation",
@@ -111215,8 +111215,8 @@
         "organizations",
         "projects"
       ],
-      "method_count": 374,
-      "regional_method_count": 0,
+      "method_count": 380,
+      "regional_method_count": 6,
       "methods": [
         {
           "id": "apigee.hybrid.issuers.list",
@@ -137959,8 +137959,8 @@
         "organizations",
         "projects"
       ],
-      "method_count": 212,
-      "regional_method_count": 211,
+      "method_count": 214,
+      "regional_method_count": 213,
       "methods": [
         {
           "id": "dataplex.organizations.locations.encryptionConfigs.create",
@@ -164017,7 +164017,7 @@
           "id": "observability.projects.locations.buckets.reprovision",
           "httpMethod": "POST",
           "path": "v1/projects/{projectsId}/locations/{locationsId}/buckets/{bucketsId}:reprovision",
-          "description": "Initiates reprovisioning of a bucket. This is allowed only a single time for a bucket and results in data loss. Subsequent calls to this method for the same bucket will result in a FAILED_PRECONDITION (400 Bad Request...",
+          "description": "Initiates reprovisioning of a `_Trace` observability bucket to match the configured default `Settings` (storage location and Cloud KMS key) for the project, folder, or organization. Use this method to satisfy data res...",
           "scopes": [
             "cloud-platform"
           ],
@@ -177075,7 +177075,7 @@
         "v1beta4"
       ],
       "title": "Cloud SQL Admin API",
-      "description": "Cloud SQL Admin API",
+      "description": "Cloud SQL Admin API.",
       "documentation_link": "https://cloud.google.com/sql/docs",
       "root_url": "https://sqladmin.googleapis.com/",
       "resources": [
@@ -185913,28 +185913,20 @@
   },
   "whats_new": [
     {
-      "date": "2026-12-16",
-      "type": "Regional Expansion",
-      "service": "AlloyDB",
-      "region_id": "africa-south1",
-      "region_name": "Johannesburg",
-      "details": "AlloyDB added to Johannesburg (africa-south1)"
-    },
-    {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "type": "New AI Model",
-      "service": "Gemini Decision 2",
-      "region_id": "gemini-decision-2",
+      "service": "Gemini 3 Pro Image (Nano Banana Pro)",
+      "region_id": "gemini-3-pro-image",
       "region_name": "Gemini models",
-      "details": "New AI Model 'Gemini Decision 2' (gemini-decision-2) launched in Global + Multi-Region (EU/US)"
+      "details": "New AI Model 'Gemini 3 Pro Image (Nano Banana Pro)' (gemini-3-pro-image) launched in Global"
     },
     {
-      "date": "2026-12-16",
-      "type": "New Discovery API",
-      "service": "Business Profile Reviews API",
-      "region_id": "businessprofilereviews.googleapis.com",
-      "region_name": "v1alpha",
-      "details": "New Google Cloud REST API businessprofilereviews.googleapis.com (6 operations)"
+      "date": "2026-12-17",
+      "type": "New AI Model",
+      "service": "Gemini 3.1 Flash Image (Nano Banana 2)",
+      "region_id": "gemini-3.1-flash-image",
+      "region_name": "Gemini models",
+      "details": "New AI Model 'Gemini 3.1 Flash Image (Nano Banana 2)' (gemini-3.1-flash-image) launched in Global + Multi-Region (EU/US)"
     },
     {
       "date": "2026",
@@ -186083,23 +186075,23 @@
   ],
   "release_notes": [
     {
-      "id": "2c06c11aa85d",
+      "id": "0ca1c6d00489",
       "date": "2026-12-16",
       "release_type": "Feature",
-      "product_name": "Compute Engine",
-      "service_slug": "compute-engine",
-      "category": "Compute",
-      "summary": "Generally available : C4D instances support multi-writer mode for Hyperdisk Balanced, Hyperdisk Extreme, and Hyperdisk Balanced High Availability volumes. For more information, see Sharing a disk between instances .",
+      "product_name": "AlloyDB",
+      "service_slug": "alloydb",
+      "category": "Storage & Databases",
+      "summary": "Database server compatibility with PostgreSQL version 19 is available in Preview . You can create AlloyDB clusters with PostgreSQL 19 compatibility by using the Google Cloud CLI ( gcloud beta alloydb ) or the AlloyDB API ( v1beta ). PostgreSQL 19 isn't availab\u2026",
       "url": "https://docs.cloud.google.com/release-notes#December_16_2026"
     },
     {
-      "id": "829369e1aa60",
+      "id": "ae623fbeb5fa",
       "date": "2026-12-15",
       "release_type": "Feature",
-      "product_name": "Apigee",
-      "service_slug": "apigee",
-      "category": "API Management",
-      "summary": "Semantic cache and Model Armor metrics on the AI performance dashboard Added semantic cache and Model Armor metrics to the AI performance dashboard in Insights: Cache hit rate and Semantic cache effectiveness report how often the semantic cache serves a reques\u2026",
+      "product_name": "Cluster Director",
+      "service_slug": "cluster-director",
+      "category": "Compute",
+      "summary": "Cluster Director is generally available ( GA ). Cluster Director is generally available ( GA ). Semantic cache and Model Armor metrics on the AI performance dashboard Added semantic cache and Model Armor metrics to the AI performance dashboard in Insights: Cac\u2026",
       "url": "https://docs.cloud.google.com/release-notes#December_15_2026"
     },
     {
