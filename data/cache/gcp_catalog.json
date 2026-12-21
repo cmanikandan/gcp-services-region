@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-20 11:17:35 UTC",
-    "generated_epoch": 1797765456,
+    "generated_at": "2026-12-21 13:39:22 UTC",
+    "generated_epoch": 1797860363,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 104.69,
+    "harvest_duration_seconds": 101.39,
     "fetcher_stats": {
       "network_requests": 224,
       "cache_hits": 0,
@@ -25574,22 +25574,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquerydatapolicy",
           "service_endpoint": "bigquerydatapolicy.googleapis.com",
           "preferred_version": "v2",
@@ -25628,6 +25612,22 @@
           ]
         },
         {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigqueryreservation",
           "service_endpoint": "bigqueryreservation.googleapis.com",
           "preferred_version": "v1",
@@ -25645,9 +25645,9 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigqueryreservation.googleapis.com"
       ],
       "total_api_methods": 134,
@@ -26049,94 +26049,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
           "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
@@ -26324,6 +26236,101 @@
             "cloud-platform"
           ],
           "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.cancel",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
+          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
+          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs/{jobsId}",
+          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.getQueryResults",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/queries/{queriesId}",
+          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "devstorage.full_control",
+            "devstorage.read_only",
+            "devstorage.read_write"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.query",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/queries",
+          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.models.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
         }
       ],
       "sla": {
@@ -26409,22 +26416,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquerydatapolicy",
           "service_endpoint": "bigquerydatapolicy.googleapis.com",
           "preferred_version": "v2",
@@ -26460,6 +26451,22 @@
             "rowAccessPolicies",
             "tabledata",
             "tables"
+          ]
+        },
+        {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
           ]
         },
         {
@@ -26506,9 +26513,9 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigqueryreservation.googleapis.com",
         "storage.googleapis.com"
       ],
@@ -26922,94 +26929,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
           "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
@@ -27192,6 +27111,101 @@
           "httpMethod": "PUT",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
           "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. # IAM Permissions ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.cancel",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
+          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
+          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs/{jobsId}",
+          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.getQueryResults",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/queries/{queriesId}",
+          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "devstorage.full_control",
+            "devstorage.read_only",
+            "devstorage.read_write"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.query",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/queries",
+          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.models.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
           "scopes": [
             "bigquery",
             "cloud-platform"
@@ -35115,6 +35129,21 @@
       "multi_regions": [],
       "apis": [
         {
+          "name": "datapipelines",
+          "service_endpoint": "datapipelines.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "Data pipelines API",
+          "documentation_link": "https://cloud.google.com/dataflow/docs/guides/data-pipelines",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "dataflow",
           "service_endpoint": "dataflow.googleapis.com",
           "preferred_version": "v1b3",
@@ -35130,26 +35159,11 @@
             "organizations",
             "projects"
           ]
-        },
-        {
-          "name": "datapipelines",
-          "service_endpoint": "datapipelines.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "Data pipelines API",
-          "documentation_link": "https://cloud.google.com/dataflow/docs/guides/data-pipelines",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
-        "dataflow.googleapis.com",
-        "datapipelines.googleapis.com"
+        "datapipelines.googleapis.com",
+        "dataflow.googleapis.com"
       ],
       "total_api_methods": 65,
       "resources": [
@@ -35158,6 +35172,86 @@
         "projects"
       ],
       "methods": [
+        {
+          "id": "datapipelines.projects.locations.pipelines.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines",
+          "description": "Creates a pipeline. For a batch pipeline, you can pass scheduler information. Data Pipelines uses the scheduler information to create an internal scheduler that runs jobs periodically. If the internal scheduler is not...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}",
+          "description": "Deletes a pipeline. If a scheduler job is attached to the pipeline, it will be deleted.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}",
+          "description": "Looks up a single pipeline. Returns a \"NOT_FOUND\" error if no such pipeline exists. Returns a \"FORBIDDEN\" error if the caller doesn't have permission to access it.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.jobs.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}/jobs",
+          "description": "Lists jobs for a given pipeline. Throws a \"FORBIDDEN\" error if the caller doesn't have permission to access it.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines",
+          "description": "Lists pipelines. Returns a \"FORBIDDEN\" error if the caller doesn't have permission to access it.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}",
+          "description": "Updates a pipeline. If successful, the updated Pipeline is returned. Returns `NOT_FOUND` if the pipeline doesn't exist. If UpdatePipeline does not return successfully, you can retry the UpdatePipeline request until yo...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.run",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}:run",
+          "description": "Creates a job for the specified pipeline directly. You can use this method when the internal scheduler is not configured and you want to trigger the job directly or through an external system. Returns a \"NOT_FOUND\" er...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datapipelines.projects.locations.pipelines.stop",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}:stop",
+          "description": "Freezes pipeline execution permanently. If there's a corresponding scheduler entry, it's deleted, and the pipeline state is changed to \"ARCHIVED\". However, pipeline metadata is retained.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
         {
           "id": "dataflow.folders.locations.configStoreSettings.create",
           "httpMethod": "POST",
@@ -35729,91 +35823,6 @@
             "compute"
           ],
           "isRegional": false
-        },
-        {
-          "id": "dataflow.projects.snapshots.list",
-          "httpMethod": "GET",
-          "path": "v1b3/projects/{projectId}/snapshots",
-          "description": "Lists snapshots.",
-          "scopes": [
-            "cloud-platform",
-            "compute"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "dataflow.projects.templates.create",
-          "httpMethod": "POST",
-          "path": "v1b3/projects/{projectId}/templates",
-          "description": "Creates a Cloud Dataflow job from a template. Do not enter confidential information when you supply string values using the API. To create a job, we recommend using `projects.locations.templates.create` with a [region...",
-          "scopes": [
-            "cloud-platform",
-            "compute"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "dataflow.projects.templates.get",
-          "httpMethod": "GET",
-          "path": "v1b3/projects/{projectId}/templates:get",
-          "description": "Get the template associated with a template. To get the template, we recommend using `projects.locations.templates.get` with a [regional endpoint] (https://cloud.google.com/dataflow/docs/concepts/regional-endpoints). ...",
-          "scopes": [
-            "cloud-platform",
-            "compute"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "dataflow.projects.templates.launch",
-          "httpMethod": "POST",
-          "path": "v1b3/projects/{projectId}/templates:launch",
-          "description": "Launches a template. To launch a template, we recommend using `projects.locations.templates.launch` with a [regional endpoint] (https://cloud.google.com/dataflow/docs/concepts/regional-endpoints). Using `projects.temp...",
-          "scopes": [
-            "cloud-platform",
-            "compute"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "dataflow.projects.workerMessages",
-          "httpMethod": "POST",
-          "path": "v1b3/projects/{projectId}/WorkerMessages",
-          "description": "Send a worker_message to the service.",
-          "scopes": [
-            "cloud-platform",
-            "compute"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "datapipelines.projects.locations.pipelines.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines",
-          "description": "Creates a pipeline. For a batch pipeline, you can pass scheduler information. Data Pipelines uses the scheduler information to create an internal scheduler that runs jobs periodically. If the internal scheduler is not...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datapipelines.projects.locations.pipelines.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}",
-          "description": "Deletes a pipeline. If a scheduler job is attached to the pipeline, it will be deleted.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datapipelines.projects.locations.pipelines.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/pipelines/{pipelinesId}",
-          "description": "Looks up a single pipeline. Returns a \"NOT_FOUND\" error if no such pipeline exists. Returns a \"FORBIDDEN\" error if the caller doesn't have permission to access it.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
         }
       ],
       "sla": {
@@ -43114,22 +43123,6 @@
           ]
         },
         {
-          "name": "iamcredentials",
-          "service_endpoint": "iamcredentials.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "IAM Service Account Credentials API",
-          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
-          "method_count": 7,
-          "regional_method_count": 2,
-          "resources": [
-            "locations",
-            "projects"
-          ]
-        },
-        {
           "name": "iam",
           "service_endpoint": "iam.googleapis.com",
           "preferred_version": "v2",
@@ -43144,6 +43137,22 @@
           "regional_method_count": 0,
           "resources": [
             "policies"
+          ]
+        },
+        {
+          "name": "iamcredentials",
+          "service_endpoint": "iamcredentials.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "IAM Service Account Credentials API",
+          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
+          "method_count": 7,
+          "regional_method_count": 2,
+          "resources": [
+            "locations",
+            "projects"
           ]
         },
         {
@@ -43207,8 +43216,8 @@
         "agentidentitycredentials.googleapis.com",
         "agentidentity.googleapis.com",
         "ces.googleapis.com",
-        "iamcredentials.googleapis.com",
         "iam.googleapis.com",
+        "iamcredentials.googleapis.com",
         "policysimulator.googleapis.com",
         "policytroubleshooter.googleapis.com",
         "sts.googleapis.com"
@@ -69537,22 +69546,6 @@
           ]
         },
         {
-          "name": "bigqueryconnection",
-          "service_endpoint": "bigqueryconnection.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1",
-            "v1beta1"
-          ],
-          "title": "BigQuery Connection API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
-          "method_count": 8,
-          "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "bigquerydatapolicy",
           "service_endpoint": "bigquerydatapolicy.googleapis.com",
           "preferred_version": "v2",
@@ -69591,6 +69584,22 @@
           ]
         },
         {
+          "name": "bigqueryconnection",
+          "service_endpoint": "bigqueryconnection.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1",
+            "v1beta1"
+          ],
+          "title": "BigQuery Connection API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
+          "method_count": 8,
+          "regional_method_count": 8,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigqueryreservation",
           "service_endpoint": "bigqueryreservation.googleapis.com",
           "preferred_version": "v1",
@@ -69608,9 +69617,9 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "bigqueryreservation.googleapis.com"
       ],
       "total_api_methods": 134,
@@ -70012,94 +70021,6 @@
           "isRegional": true
         },
         {
-          "id": "bigqueryconnection.projects.locations.connections.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Creates a new connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Deletes connection and associated credential.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Returns specified connection.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections",
-          "description": "Returns a list of connections in the given project.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}",
-          "description": "Updates the specified connection. For security reasons, also resets credential if connection properties are in the update field mask.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:setIamPolicy",
-          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "bigqueryconnection.projects.locations.connections.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/connections/{connectionsId}:testIamPermissions",
-          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
           "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
           "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
@@ -70282,6 +70203,101 @@
           "httpMethod": "PUT",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
           "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. # IAM Permissions ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.cancel",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
+          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
+          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.get",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs/{jobsId}",
+          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.getQueryResults",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/queries/{queriesId}",
+          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.insert",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "devstorage.full_control",
+            "devstorage.read_only",
+            "devstorage.read_write"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.list",
+          "httpMethod": "GET",
+          "path": "projects/{projectsId}/jobs",
+          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.jobs.query",
+          "httpMethod": "POST",
+          "path": "projects/{projectsId}/queries",
+          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform",
+            "cloud-platform.read-only"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "bigquery.models.delete",
+          "httpMethod": "DELETE",
+          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
+          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
           "scopes": [
             "bigquery",
             "cloud-platform"
