@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-24 12:53:03 UTC",
-    "generated_epoch": 1798116784,
+    "generated_at": "2026-12-25 12:44:02 UTC",
+    "generated_epoch": 1798202643,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 101.43,
+    "harvest_duration_seconds": 99.13,
     "fetcher_stats": {
-      "network_requests": 224,
+      "network_requests": 225,
       "cache_hits": 0,
       "retries": 8,
       "errors": 3
@@ -27,8 +27,8 @@
       "low_co2_regions": 15,
       "ai_models": 94,
       "ai_model_families": 12,
-      "discovery_apis": 203,
-      "total_api_methods": 10557,
+      "discovery_apis": 204,
+      "total_api_methods": 10568,
       "edge_pops": 101,
       "cloud_cdn_pops": 75,
       "media_cdn_pops": 62,
@@ -25589,6 +25589,37 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -25609,45 +25640,14 @@
             "tabledata",
             "tables"
           ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
         "bigqueryconnection.googleapis.com",
-        "bigquery.googleapis.com",
+        "bigquerydatapolicy.googleapis.com",
         "bigqueryreservation.googleapis.com",
-        "bigquerydatapolicy.googleapis.com"
+        "bigquery.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -26136,202 +26136,191 @@
           "isRegional": true
         },
         {
-          "id": "bigquery.datasets.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Deletes the dataset specified by the datasetId value. Before you can delete a dataset, you must delete all its tables, either manually or by specifying deleteContents. Immediately after deletion, you can create anothe...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Returns the dataset specified by datasetID. # IAM Permissions Requires the `bigquery.datasets.get` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.insert",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Creates a new empty dataset. # IAM Permissions Requires the `bigquery.datasets.create` permission on the project.",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Lists all datasets in the specified project to which the user has been granted the READER dataset role. # IAM Permissions Requires no specific IAM permission(s) to use this method. Results are filtered to only include...",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.patch",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
           "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. This method suppor...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.undelete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}:undelete",
-          "description": "Undeletes a dataset which is within time travel window based on datasetId. If a time is specified, the dataset version deleted at that time is undeleted, else the last live version is undeleted. # IAM Permissions Requ...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.update",
-          "httpMethod": "PUT",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. # IAM Permissions ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.cancel",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
-          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.delete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Creates a new capacity commitment resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.delete",
           "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
-          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Deletes a capacity commitment. Attempting to delete capacity commitment before its commitment_end_time will fail with the error code `google.rpc.Code.FAILED_PRECONDITION`.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.get",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs/{jobsId}",
-          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.getQueryResults",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/queries/{queriesId}",
-          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "devstorage.full_control",
-            "devstorage.read_only",
-            "devstorage.read_write"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.query",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/queries",
-          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Returns information about the capacity commitment.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.list",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Lists all the capacity commitments for the admin project.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.merge",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments:merge",
+          "description": "Merges capacity commitments of the same plan into a single commitment. The resulting capacity commitment has the greater commitment_end_time out of the to-be-merged capacity commitments. Attempting to merge capacity c...",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Updates an existing capacity commitment. Only `plan` and `renewal_plan` fields can be updated. Plan can only be changed to a plan of a longer commitment period. Attempting to change to a plan with shorter commitment p...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.split",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}:split",
+          "description": "Splits capacity commitment to two commitments of the same plan and `commitment_end_time`. A common use case is to enable downgrading commitments. For example, in order to downgrade from 10000 slots to 8000, you might ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
         }
       ],
       "sla": {
@@ -26433,6 +26422,37 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -26452,37 +26472,6 @@
             "rowAccessPolicies",
             "tabledata",
             "tables"
-          ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
           ]
         },
         {
@@ -26515,9 +26504,9 @@
       "api_names": [
         "analyticshub.googleapis.com",
         "bigqueryconnection.googleapis.com",
-        "bigquery.googleapis.com",
-        "bigqueryreservation.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
+        "bigqueryreservation.googleapis.com",
+        "bigquery.googleapis.com",
         "storage.googleapis.com"
       ],
       "total_api_methods": 220,
@@ -27018,202 +27007,191 @@
           "isRegional": true
         },
         {
-          "id": "bigquery.datasets.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Deletes the dataset specified by the datasetId value. Before you can delete a dataset, you must delete all its tables, either manually or by specifying deleteContents. Immediately after deletion, you can create anothe...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Returns the dataset specified by datasetID. # IAM Permissions Requires the `bigquery.datasets.get` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.insert",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Creates a new empty dataset. # IAM Permissions Requires the `bigquery.datasets.create` permission on the project.",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Lists all datasets in the specified project to which the user has been granted the READER dataset role. # IAM Permissions Requires no specific IAM permission(s) to use this method. Results are filtered to only include...",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.patch",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
           "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. This method suppor...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.undelete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}:undelete",
-          "description": "Undeletes a dataset which is within time travel window based on datasetId. If a time is specified, the dataset version deleted at that time is undeleted, else the last live version is undeleted. # IAM Permissions Requ...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.update",
-          "httpMethod": "PUT",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. # IAM Permissions ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.cancel",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
-          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.delete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Creates a new capacity commitment resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.delete",
           "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
-          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Deletes a capacity commitment. Attempting to delete capacity commitment before its commitment_end_time will fail with the error code `google.rpc.Code.FAILED_PRECONDITION`.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.get",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs/{jobsId}",
-          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.getQueryResults",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/queries/{queriesId}",
-          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "devstorage.full_control",
-            "devstorage.read_only",
-            "devstorage.read_write"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.query",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/queries",
-          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Returns information about the capacity commitment.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.list",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Lists all the capacity commitments for the admin project.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.merge",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments:merge",
+          "description": "Merges capacity commitments of the same plan into a single commitment. The resulting capacity commitment has the greater commitment_end_time out of the to-be-merged capacity commitments. Attempting to merge capacity c...",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Updates an existing capacity commitment. Only `plan` and `renewal_plan` fields can be updated. Plan can only be changed to a plan of a longer commitment period. Attempting to change to a plan with shorter commitment p...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.split",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}:split",
+          "description": "Splits capacity commitment to two commitments of the same plan and `commitment_end_time`. A common use case is to enable downgrading commitments. For example, in order to downgrade from 10000 slots to 8000, you might ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
         }
       ],
       "sla": {
@@ -69570,6 +69548,37 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -69590,45 +69599,14 @@
             "tabledata",
             "tables"
           ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
         "bigqueryconnection.googleapis.com",
-        "bigquery.googleapis.com",
+        "bigquerydatapolicy.googleapis.com",
         "bigqueryreservation.googleapis.com",
-        "bigquerydatapolicy.googleapis.com"
+        "bigquery.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -70117,202 +70095,191 @@
           "isRegional": true
         },
         {
-          "id": "bigquery.datasets.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Deletes the dataset specified by the datasetId value. Before you can delete a dataset, you must delete all its tables, either manually or by specifying deleteContents. Immediately after deletion, you can create anothe...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Returns the dataset specified by datasetID. # IAM Permissions Requires the `bigquery.datasets.get` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.datasets.insert",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Creates a new empty dataset. # IAM Permissions Requires the `bigquery.datasets.create` permission on the project.",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets",
-          "description": "Lists all datasets in the specified project to which the user has been granted the READER dataset role. # IAM Permissions Requires no specific IAM permission(s) to use this method. Results are filtered to only include...",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.patch",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
           "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. This method suppor...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.undelete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}:undelete",
-          "description": "Undeletes a dataset which is within time travel window based on datasetId. If a time is specified, the dataset version deleted at that time is undeleted, else the last live version is undeleted. # IAM Permissions Requ...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.datasets.update",
-          "httpMethod": "PUT",
-          "path": "projects/{projectsId}/datasets/{datasetsId}",
-          "description": "Updates information in an existing dataset. The update method replaces the entire dataset resource, whereas the patch method only replaces fields that are provided in the submitted dataset resource. # IAM Permissions ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.cancel",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
           "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs/{jobsId}/cancel",
-          "description": "Requests that a job be cancelled. This call will return immediately, and the client will need to poll for the job status to see if the cancel completed successfully. Cancelled jobs may still incur costs. # IAM Permiss...",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.delete",
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Creates a new capacity commitment resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.delete",
           "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/jobs/{jobsId}/delete",
-          "description": "Requests the deletion of the metadata of a job. This call returns when the job's metadata is deleted. # IAM Permissions Requires the `bigquery.jobs.delete` permission on the job resource.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Deletes a capacity commitment. Attempting to delete capacity commitment before its commitment_end_time will fail with the error code `google.rpc.Code.FAILED_PRECONDITION`.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.jobs.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.get",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs/{jobsId}",
-          "description": "Returns information about a specific job. Job information is available for a six month period after creation. Requires that you're the person who ran the job, or have the Is Owner project role. # IAM Permissions Requi...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.getQueryResults",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/queries/{queriesId}",
-          "description": "RPC to get the results of a query job. # IAM Permissions Requires the following IAM permission(s) to use this method: - `bigquery.jobs.get` on the job. - `bigquery.tables.getData` on the destination table. If the user...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Starts a new asynchronous job. This API has two different kinds of endpoint URIs, as this method supports a variety of use cases. * The *Metadata* URI is used for most interactions, as it accepts the job configuration...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "devstorage.full_control",
-            "devstorage.read_only",
-            "devstorage.read_write"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/jobs",
-          "description": "Lists all jobs that you started in the specified project. Job information is available for a six month period after creation. The job list is sorted in reverse chronological order, by job creation time. Requires the C...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.jobs.query",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/queries",
-          "description": "Runs a BigQuery SQL query synchronously and returns query results if the query completes within a specified timeout. # IAM Permissions Requires the `bigquery.jobs.create` permission on the project resource. Data-level...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Deletes the model specified by modelId from the dataset. # IAM Permissions Requires the `bigquery.models.delete` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Returns information about the capacity commitment.",
           "scopes": [
             "bigquery",
             "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.get",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.list",
           "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments",
+          "description": "Lists all the capacity commitments for the admin project.",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
         },
         {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.merge",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments:merge",
+          "description": "Merges capacity commitments of the same plan into a single commitment. The resulting capacity commitment has the greater commitment_end_time out of the to-be-merged capacity commitments. Attempting to merge capacity c...",
           "scopes": [
             "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
+            "cloud-platform"
           ],
-          "isRegional": false
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}",
+          "description": "Updates an existing capacity commitment. Only `plan` and `renewal_plan` fields can be updated. Plan can only be changed to a plan of a longer commitment period. Attempting to change to a plan with shorter commitment p...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigqueryreservation.projects.locations.capacityCommitments.split",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/capacityCommitments/{capacityCommitmentsId}:split",
+          "description": "Splits capacity commitment to two commitments of the same plan and `commitment_end_time`. A common use case is to enable downgrading commitments. For example, in order to downgrade from 10000 slots to 8000, you might ...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
         }
       ],
       "sla": {
@@ -121419,6 +121386,135 @@
           "httpMethod": "GET",
           "path": "v1/locations/{locationsId}/policy",
           "description": "Gets the current system policy in the specified location.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        }
+      ]
+    },
+    {
+      "name": "blockchainnodeengine",
+      "service_endpoint": "blockchainnodeengine.googleapis.com",
+      "preferred_version": "v1",
+      "all_versions": [
+        "v1"
+      ],
+      "title": "Blockchain Node Engine API",
+      "description": "",
+      "documentation_link": "https://cloud.google.com/blockchain-node-engine",
+      "root_url": "https://blockchainnodeengine.googleapis.com/",
+      "resources": [
+        "projects"
+      ],
+      "method_count": 11,
+      "regional_method_count": 10,
+      "methods": [
+        {
+          "id": "blockchainnodeengine.projects.locations.blockchainNodes.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes",
+          "description": "Creates a new blockchain node in a given project and location.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.blockchainNodes.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
+          "description": "Deletes a single blockchain node.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.blockchainNodes.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
+          "description": "Gets details of a single blockchain node.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.blockchainNodes.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes",
+          "description": "Lists blockchain nodes in a given project and location.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.blockchainNodes.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
+          "description": "Updates the parameters of a single blockchain node.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}",
+          "description": "Gets information about a location.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations",
+          "description": "Lists information about the supported locations for this service. This method lists locations based on the resource scope provided in the ListLocationsRequest.name field: * **Global locations**: If `name` is empty, th...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.operations.cancel",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}:cancel",
+          "description": "Starts asynchronous cancellation on a long-running operation. The server makes a best effort to cancel the operation, but success is not guaranteed. If the server doesn't support this method, it returns `google.rpc.Co...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.operations.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
+          "description": "Deletes a long-running operation. This method indicates that the client is no longer interested in the operation result. It does not cancel the operation. If the server doesn't support this method, it returns `google....",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.operations.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
+          "description": "Gets the latest state of a long-running operation. Clients can use this method to poll the operation result at intervals as recommended by the API service.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "blockchainnodeengine.projects.locations.operations.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations",
+          "description": "Lists operations that match the specified filter in the request. If the server doesn't support this method, it returns `UNIMPLEMENTED`.",
           "scopes": [
             "cloud-platform"
           ],
@@ -185828,12 +185924,12 @@
   },
   "whats_new": [
     {
-      "date": "2026-12-24",
-      "type": "New AI Model",
-      "service": "Gemini Helium for cyber",
-      "region_id": "gemini-helium-cyber-permissive",
-      "region_name": "Gemini models",
-      "details": "New AI Model 'Gemini Helium for cyber' (gemini-helium-cyber-permissive) launched in Global + Multi-Region (US)"
+      "date": "2026-12-25",
+      "type": "New Discovery API",
+      "service": "Blockchain Node Engine API",
+      "region_id": "blockchainnodeengine.googleapis.com",
+      "region_name": "v1",
+      "details": "New Google Cloud REST API blockchainnodeengine.googleapis.com (11 operations)"
     },
     {
       "date": "2026",
