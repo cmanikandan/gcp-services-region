@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-31 13:34:24 UTC",
-    "generated_epoch": 1798724065,
+    "generated_at": "2027-01-01 14:01:41 UTC",
+    "generated_epoch": 1798812102,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 101.64,
+    "harvest_duration_seconds": 98.37,
     "fetcher_stats": {
-      "network_requests": 225,
+      "network_requests": 224,
       "cache_hits": 0,
       "retries": 8,
       "errors": 3
@@ -27,8 +27,8 @@
       "low_co2_regions": 15,
       "ai_models": 94,
       "ai_model_families": 12,
-      "discovery_apis": 204,
-      "total_api_methods": 10568,
+      "discovery_apis": 203,
+      "total_api_methods": 10557,
       "edge_pops": 101,
       "cloud_cdn_pops": 75,
       "media_cdn_pops": 62,
@@ -25577,6 +25577,22 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -25628,30 +25644,14 @@
           "resources": [
             "projects"
           ]
-        },
-        {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
+        "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
         "bigqueryconnection.googleapis.com",
-        "bigqueryreservation.googleapis.com",
-        "bigquerydatapolicy.googleapis.com"
+        "bigqueryreservation.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -26052,6 +26052,116 @@
           "isRegional": true
         },
         {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
+          "httpMethod": "PATCH",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -26224,123 +26334,6 @@
             "cloud-platform"
           ],
           "isRegional": false
-        },
-        {
-          "id": "bigquery.models.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.patch",
-          "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.getServiceAccount",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/serviceAccount",
-          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.list",
-          "httpMethod": "GET",
-          "path": "projects",
-          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
         }
       ],
       "sla": {
@@ -26426,6 +26419,22 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -26479,22 +26488,6 @@
           ]
         },
         {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
           "name": "storage",
           "service_endpoint": "storage.googleapis.com",
           "preferred_version": "v1",
@@ -26523,10 +26516,10 @@
       ],
       "api_names": [
         "analyticshub.googleapis.com",
+        "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
         "bigqueryconnection.googleapis.com",
         "bigqueryreservation.googleapis.com",
-        "bigquerydatapolicy.googleapis.com",
         "storage.googleapis.com"
       ],
       "total_api_methods": 220,
@@ -26939,6 +26932,116 @@
           "isRegional": true
         },
         {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
+          "httpMethod": "PATCH",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -27109,123 +27212,6 @@
           "scopes": [
             "bigquery",
             "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.patch",
-          "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.getServiceAccount",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/serviceAccount",
-          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.list",
-          "httpMethod": "GET",
-          "path": "projects",
-          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
           ],
           "isRegional": false
         }
@@ -33415,23 +33401,6 @@
       "multi_regions": [],
       "apis": [
         {
-          "name": "datalineage",
-          "service_endpoint": "datalineage.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "Data Lineage API",
-          "documentation_link": "https://cloud.google.com/data-catalog",
-          "method_count": 28,
-          "regional_method_count": 28,
-          "resources": [
-            "folders",
-            "organizations",
-            "projects"
-          ]
-        },
-        {
           "name": "datacatalog",
           "service_endpoint": "datacatalog.googleapis.com",
           "preferred_version": "v1",
@@ -33447,11 +33416,28 @@
             "organizations",
             "projects"
           ]
+        },
+        {
+          "name": "datalineage",
+          "service_endpoint": "datalineage.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "Data Lineage API",
+          "documentation_link": "https://cloud.google.com/data-catalog",
+          "method_count": 28,
+          "regional_method_count": 28,
+          "resources": [
+            "folders",
+            "organizations",
+            "projects"
+          ]
         }
       ],
       "api_names": [
-        "datalineage.googleapis.com",
-        "datacatalog.googleapis.com"
+        "datacatalog.googleapis.com",
+        "datalineage.googleapis.com"
       ],
       "total_api_methods": 52,
       "resources": [
@@ -33460,6 +33446,246 @@
         "projects"
       ],
       "methods": [
+        {
+          "id": "datacatalog.organizations.locations.retrieveConfig",
+          "httpMethod": "GET",
+          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:retrieveConfig",
+          "description": "Retrieves the configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization, including all the projects under it which have a separate configuration set.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.organizations.locations.retrieveEffectiveConfig",
+          "httpMethod": "GET",
+          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:retrieveEffectiveConfig",
+          "description": "Retrieves the effective configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization or project. If there is no specific configuration set for the resource, the se...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.organizations.locations.setConfig",
+          "httpMethod": "POST",
+          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:setConfig",
+          "description": "Sets the configuration related to the migration to Dataplex Universal Catalog for an organization or project.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.retrieveEffectiveConfig",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}:retrieveEffectiveConfig",
+          "description": "Retrieves the effective configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization or project. If there is no specific configuration set for the resource, the se...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.setConfig",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}:setConfig",
+          "description": "Sets the configuration related to the migration to Dataplex Universal Catalog for an organization or project.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies",
+          "description": "Creates a taxonomy in a specified project. The taxonomy is initially empty, that is, it doesn't contain policy tags.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
+          "description": "Deletes a taxonomy, including all policy tags in this taxonomy, their associated policies, and the policy tags references from BigQuery columns.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.export",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies:export",
+          "description": "Exports taxonomies in the requested type and returns them, including their policy tags. The requested taxonomies must belong to the same project. This method generates `SerializedTaxonomy` protocol buffers with nested...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
+          "description": "Gets a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:getIamPolicy",
+          "description": "Gets the IAM policy for a policy tag or a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.import",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies:import",
+          "description": "Creates new taxonomies (including their policy tags) in a given project by importing from inlined or cross-regional sources. For a cross-regional source, new taxonomies are created by copying from a source in another ...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies",
+          "description": "Lists all taxonomies in a project in a particular location that you have a permission to view.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
+          "description": "Updates a taxonomy, including its display name, description, and activated policy types.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.create",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags",
+          "description": "Creates a policy tag in a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
+          "description": "Deletes a policy tag together with the following: * All of its descendant policy tags, if any * Policies associated with the policy tag and its descendants * References from BigQuery table schema of the policy tag and...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
+          "description": "Gets a policy tag.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:getIamPolicy",
+          "description": "Gets the IAM policy for a policy tag or a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags",
+          "description": "Lists all policy tags in a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
+          "description": "Updates a policy tag, including its display name, description, and parent policy tag.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:setIamPolicy",
+          "description": "Sets the IAM policy for a policy tag or a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.policyTags.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:testIamPermissions",
+          "description": "Returns your permissions on a specified policy tag or taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.replace",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:replace",
+          "description": "Replaces (updates) a taxonomy and all its policy tags. The taxonomy and its entire hierarchy of policy tags must be represented literally by `SerializedTaxonomy` and the nested `SerializedPolicyTag` messages. This ope...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:setIamPolicy",
+          "description": "Sets the IAM policy for a policy tag or a taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "datacatalog.projects.locations.taxonomies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:testIamPermissions",
+          "description": "Returns your permissions on a specified policy tag or taxonomy.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
         {
           "id": "datalineage.folders.locations.config.get",
           "httpMethod": "GET",
@@ -33761,246 +33987,6 @@
             "cloud-platform",
             "datalineage.read-write",
             "datalineage.readonly"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.organizations.locations.retrieveConfig",
-          "httpMethod": "GET",
-          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:retrieveConfig",
-          "description": "Retrieves the configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization, including all the projects under it which have a separate configuration set.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.organizations.locations.retrieveEffectiveConfig",
-          "httpMethod": "GET",
-          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:retrieveEffectiveConfig",
-          "description": "Retrieves the effective configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization or project. If there is no specific configuration set for the resource, the se...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.organizations.locations.setConfig",
-          "httpMethod": "POST",
-          "path": "v1/organizations/{organizationsId}/locations/{locationsId}:setConfig",
-          "description": "Sets the configuration related to the migration to Dataplex Universal Catalog for an organization or project.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.retrieveEffectiveConfig",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}:retrieveEffectiveConfig",
-          "description": "Retrieves the effective configuration related to the migration from Data Catalog to Dataplex Universal Catalog for a specific organization or project. If there is no specific configuration set for the resource, the se...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.setConfig",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}:setConfig",
-          "description": "Sets the configuration related to the migration to Dataplex Universal Catalog for an organization or project.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies",
-          "description": "Creates a taxonomy in a specified project. The taxonomy is initially empty, that is, it doesn't contain policy tags.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
-          "description": "Deletes a taxonomy, including all policy tags in this taxonomy, their associated policies, and the policy tags references from BigQuery columns.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.export",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies:export",
-          "description": "Exports taxonomies in the requested type and returns them, including their policy tags. The requested taxonomies must belong to the same project. This method generates `SerializedTaxonomy` protocol buffers with nested...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
-          "description": "Gets a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:getIamPolicy",
-          "description": "Gets the IAM policy for a policy tag or a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.import",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies:import",
-          "description": "Creates new taxonomies (including their policy tags) in a given project by importing from inlined or cross-regional sources. For a cross-regional source, new taxonomies are created by copying from a source in another ...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies",
-          "description": "Lists all taxonomies in a project in a particular location that you have a permission to view.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}",
-          "description": "Updates a taxonomy, including its display name, description, and activated policy types.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags",
-          "description": "Creates a policy tag in a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
-          "description": "Deletes a policy tag together with the following: * All of its descendant policy tags, if any * Policies associated with the policy tag and its descendants * References from BigQuery table schema of the policy tag and...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
-          "description": "Gets a policy tag.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:getIamPolicy",
-          "description": "Gets the IAM policy for a policy tag or a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags",
-          "description": "Lists all policy tags in a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}",
-          "description": "Updates a policy tag, including its display name, description, and parent policy tag.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:setIamPolicy",
-          "description": "Sets the IAM policy for a policy tag or a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.policyTags.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}/policyTags/{policyTagsId}:testIamPermissions",
-          "description": "Returns your permissions on a specified policy tag or taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.replace",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:replace",
-          "description": "Replaces (updates) a taxonomy and all its policy tags. The taxonomy and its entire hierarchy of policy tags must be represented literally by `SerializedTaxonomy` and the nested `SerializedPolicyTag` messages. This ope...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.setIamPolicy",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:setIamPolicy",
-          "description": "Sets the IAM policy for a policy tag or a taxonomy.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "datacatalog.projects.locations.taxonomies.testIamPermissions",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/taxonomies/{taxonomiesId}:testIamPermissions",
-          "description": "Returns your permissions on a specified policy tag or taxonomy.",
-          "scopes": [
-            "cloud-platform"
           ],
           "isRegional": true
         }
@@ -43178,24 +43164,6 @@
           ]
         },
         {
-          "name": "policytroubleshooter",
-          "service_endpoint": "policytroubleshooter.googleapis.com",
-          "preferred_version": "v3",
-          "all_versions": [
-            "v1",
-            "v1beta",
-            "v3",
-            "v3beta"
-          ],
-          "title": "Policy Troubleshooter API",
-          "documentation_link": "https://cloud.google.com/iam/",
-          "method_count": 1,
-          "regional_method_count": 0,
-          "resources": [
-            "iam"
-          ]
-        },
-        {
           "name": "policysimulator",
           "service_endpoint": "policysimulator.googleapis.com",
           "preferred_version": "v1",
@@ -43213,6 +43181,24 @@
             "operations",
             "organizations",
             "projects"
+          ]
+        },
+        {
+          "name": "policytroubleshooter",
+          "service_endpoint": "policytroubleshooter.googleapis.com",
+          "preferred_version": "v3",
+          "all_versions": [
+            "v1",
+            "v1beta",
+            "v3",
+            "v3beta"
+          ],
+          "title": "Policy Troubleshooter API",
+          "documentation_link": "https://cloud.google.com/iam/",
+          "method_count": 1,
+          "regional_method_count": 0,
+          "resources": [
+            "iam"
           ]
         },
         {
@@ -43240,8 +43226,8 @@
         "ces.googleapis.com",
         "iamcredentials.googleapis.com",
         "iam.googleapis.com",
-        "policytroubleshooter.googleapis.com",
         "policysimulator.googleapis.com",
+        "policytroubleshooter.googleapis.com",
         "sts.googleapis.com"
       ],
       "total_api_methods": 146,
@@ -52823,23 +52809,6 @@
       "multi_regions": [],
       "apis": [
         {
-          "name": "pubsublite",
-          "service_endpoint": "pubsublite.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "Pub/Sub Lite API",
-          "documentation_link": "https://cloud.google.com/pubsub/lite/docs",
-          "method_count": 28,
-          "regional_method_count": 28,
-          "resources": [
-            "admin",
-            "cursor",
-            "topicStats"
-          ]
-        },
-        {
           "name": "pubsub",
           "service_endpoint": "pubsub.googleapis.com",
           "preferred_version": "v1",
@@ -52855,11 +52824,28 @@
           "resources": [
             "projects"
           ]
+        },
+        {
+          "name": "pubsublite",
+          "service_endpoint": "pubsublite.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "Pub/Sub Lite API",
+          "documentation_link": "https://cloud.google.com/pubsub/lite/docs",
+          "method_count": 28,
+          "regional_method_count": 28,
+          "resources": [
+            "admin",
+            "cursor",
+            "topicStats"
+          ]
         }
       ],
       "api_names": [
-        "pubsublite.googleapis.com",
-        "pubsub.googleapis.com"
+        "pubsub.googleapis.com",
+        "pubsublite.googleapis.com"
       ],
       "total_api_methods": 74,
       "resources": [
@@ -52869,286 +52855,6 @@
         "topicStats"
       ],
       "methods": [
-        {
-          "id": "pubsublite.admin.projects.locations.operations.cancel",
-          "httpMethod": "POST",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}:cancel",
-          "description": "Starts asynchronous cancellation on a long-running operation. The server makes a best effort to cancel the operation, but success is not guaranteed. If the server doesn't support this method, it returns `google.rpc.Co...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.operations.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
-          "description": "Deletes a long-running operation. This method indicates that the client is no longer interested in the operation result. It does not cancel the operation. If the server doesn't support this method, it returns `google....",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.operations.get",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
-          "description": "Gets the latest state of a long-running operation. Clients can use this method to poll the operation result at intervals as recommended by the API service.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.operations.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations",
-          "description": "Lists operations that match the specified filter in the request. If the server doesn't support this method, it returns `UNIMPLEMENTED`.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.create",
-          "httpMethod": "POST",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations",
-          "description": "Creates a new reservation.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
-          "description": "Deletes the specified reservation.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.get",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
-          "description": "Returns the reservation configuration.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations",
-          "description": "Returns the list of reservations for the given project.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
-          "description": "Updates properties of the specified reservation.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.reservations.topics.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}/topics",
-          "description": "Lists the topics attached to the specified reservation.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.create",
-          "httpMethod": "POST",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions",
-          "description": "Creates a new subscription.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}",
-          "description": "Deletes the specified subscription.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.get",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}",
-          "description": "Returns the subscription configuration.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions",
-          "description": "Returns the list of subscriptions for the given project.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}",
-          "description": "Updates properties of the specified subscription.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.subscriptions.seek",
-          "httpMethod": "POST",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}:seek",
-          "description": "Performs an out-of-band seek for a subscription to a specified target, which may be timestamps or named positions within the message backlog. Seek translates these targets to cursors for each partition and orchestrate...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.create",
-          "httpMethod": "POST",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics",
-          "description": "Creates a new topic.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}",
-          "description": "Deletes the specified topic.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.get",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}",
-          "description": "Returns the topic configuration.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.getPartitions",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}/partitions",
-          "description": "Returns the partition information for the requested topic.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics",
-          "description": "Returns the list of topics for the given project.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}",
-          "description": "Updates properties of the specified topic.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.admin.projects.locations.topics.subscriptions.list",
-          "httpMethod": "GET",
-          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}/subscriptions",
-          "description": "Lists the subscriptions attached to the specified topic.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.cursor.projects.locations.subscriptions.commitCursor",
-          "httpMethod": "POST",
-          "path": "v1/cursor/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}:commitCursor",
-          "description": "Updates the committed cursor.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.cursor.projects.locations.subscriptions.cursors.list",
-          "httpMethod": "GET",
-          "path": "v1/cursor/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}/cursors",
-          "description": "Returns all committed cursor information for a subscription.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.topicStats.projects.locations.topics.computeHeadCursor",
-          "httpMethod": "POST",
-          "path": "v1/topicStats/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}:computeHeadCursor",
-          "description": "Compute the head cursor for the partition. The head cursor's offset is guaranteed to be less than or equal to all messages which have not yet been acknowledged as published, and greater than the offset of any message ...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.topicStats.projects.locations.topics.computeMessageStats",
-          "httpMethod": "POST",
-          "path": "v1/topicStats/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}:computeMessageStats",
-          "description": "Compute statistics about a range of messages in a given topic and partition.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "pubsublite.topicStats.projects.locations.topics.computeTimeCursor",
-          "httpMethod": "POST",
-          "path": "v1/topicStats/projects/{projectsId}/locations/{locationsId}/topics/{topicsId}:computeTimeCursor",
-          "description": "Compute the corresponding cursor for a publish or event time in a topic partition.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
         {
           "id": "pubsub.projects.schemas.commit",
           "httpMethod": "POST",
@@ -53500,6 +53206,300 @@
             "pubsub"
           ],
           "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.subscriptions.seek",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/subscriptions/{subscriptionsId}:seek",
+          "description": "Seeks an existing subscription to a point in time or to a given snapshot, whichever is provided in the request. Snapshots are used in [Seek]( https://cloud.google.com/pubsub/docs/replay-overview) operations, which all...",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.subscriptions.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/subscriptions/{subscriptionsId}:setIamPolicy",
+          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.subscriptions.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/subscriptions/{subscriptionsId}:testIamPermissions",
+          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.create",
+          "httpMethod": "PUT",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}",
+          "description": "Creates the given topic with the given name. See the [resource name rules]( https://cloud.google.com/pubsub/docs/pubsub-basics#resource_names).",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}",
+          "description": "Deletes the topic with the given name. Returns `NOT_FOUND` if the topic does not exist. After a topic is deleted, a new topic may be created with the same name; this is an entirely new topic with none of the old confi...",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.get",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}",
+          "description": "Gets the configuration of a topic.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.getIamPolicy",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}:getIamPolicy",
+          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/topics",
+          "description": "Lists matching topics.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}",
+          "description": "Updates an existing topic by updating the fields specified in the update mask. Note that certain properties of a topic are not modifiable.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.publish",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}:publish",
+          "description": "Adds one or more messages to the topic. Returns `NOT_FOUND` if the topic does not exist.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}:setIamPolicy",
+          "description": "Sets the access control policy on the specified resource. Replaces any existing policy. Can return `NOT_FOUND`, `INVALID_ARGUMENT`, and `PERMISSION_DENIED` errors.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.snapshots.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}/snapshots",
+          "description": "Lists the names of the snapshots on this topic. Snapshots are used in [Seek](https://cloud.google.com/pubsub/docs/replay-overview) operations, which allow you to manage message acknowledgments in bulk. That is, you ca...",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.subscriptions.list",
+          "httpMethod": "GET",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}/subscriptions",
+          "description": "Lists the names of the attached subscriptions on this topic.",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsub.projects.topics.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v1/projects/{projectsId}/topics/{topicsId}:testIamPermissions",
+          "description": "Returns permissions that a caller has on the specified resource. If the resource does not exist, this will return an empty set of permissions, not a `NOT_FOUND` error. Note: This operation is designed to be used for b...",
+          "scopes": [
+            "cloud-platform",
+            "pubsub"
+          ],
+          "isRegional": false
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.operations.cancel",
+          "httpMethod": "POST",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}:cancel",
+          "description": "Starts asynchronous cancellation on a long-running operation. The server makes a best effort to cancel the operation, but success is not guaranteed. If the server doesn't support this method, it returns `google.rpc.Co...",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.operations.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
+          "description": "Deletes a long-running operation. This method indicates that the client is no longer interested in the operation result. It does not cancel the operation. If the server doesn't support this method, it returns `google....",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.operations.get",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
+          "description": "Gets the latest state of a long-running operation. Clients can use this method to poll the operation result at intervals as recommended by the API service.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.operations.list",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/operations",
+          "description": "Lists operations that match the specified filter in the request. If the server doesn't support this method, it returns `UNIMPLEMENTED`.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.create",
+          "httpMethod": "POST",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations",
+          "description": "Creates a new reservation.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
+          "description": "Deletes the specified reservation.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.get",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
+          "description": "Returns the reservation configuration.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.list",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations",
+          "description": "Returns the list of reservations for the given project.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.patch",
+          "httpMethod": "PATCH",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}",
+          "description": "Updates properties of the specified reservation.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.reservations.topics.list",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/reservations/{reservationsId}/topics",
+          "description": "Lists the topics attached to the specified reservation.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.subscriptions.create",
+          "httpMethod": "POST",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions",
+          "description": "Creates a new subscription.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.subscriptions.delete",
+          "httpMethod": "DELETE",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}",
+          "description": "Deletes the specified subscription.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.subscriptions.get",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions/{subscriptionsId}",
+          "description": "Returns the subscription configuration.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "pubsublite.admin.projects.locations.subscriptions.list",
+          "httpMethod": "GET",
+          "path": "v1/admin/projects/{projectsId}/locations/{locationsId}/subscriptions",
+          "description": "Returns the list of subscriptions for the given project.",
+          "scopes": [
+            "cloud-platform"
+          ],
+          "isRegional": true
         }
       ],
       "sla": {
@@ -69554,6 +69554,22 @@
           ]
         },
         {
+          "name": "bigquerydatapolicy",
+          "service_endpoint": "bigquerydatapolicy.googleapis.com",
+          "preferred_version": "v2",
+          "all_versions": [
+            "v1",
+            "v2"
+          ],
+          "title": "BigQuery Data Policy API",
+          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
+          "method_count": 10,
+          "regional_method_count": 10,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigquery",
           "service_endpoint": "bigquery.googleapis.com",
           "preferred_version": "v2",
@@ -69605,30 +69621,14 @@
           "resources": [
             "projects"
           ]
-        },
-        {
-          "name": "bigquerydatapolicy",
-          "service_endpoint": "bigquerydatapolicy.googleapis.com",
-          "preferred_version": "v2",
-          "all_versions": [
-            "v1",
-            "v2"
-          ],
-          "title": "BigQuery Data Policy API",
-          "documentation_link": "https://cloud.google.com/bigquery/docs/column-data-masking",
-          "method_count": 10,
-          "regional_method_count": 10,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
+        "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
         "bigqueryconnection.googleapis.com",
-        "bigqueryreservation.googleapis.com",
-        "bigquerydatapolicy.googleapis.com"
+        "bigqueryreservation.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -70029,6 +70029,116 @@
           "isRegional": true
         },
         {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.addGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:addGrantees",
+          "description": "Adds new grantees to a data policy. The new grantees will be added to the existing grantees. If the request contains a duplicate grantee, the grantee will be ignored. If the request contains a grantee that already exi...",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.create",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "Creates a new data policy under a project with the given `data_policy_id` (used as the display name), and data policy type.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.delete",
+          "httpMethod": "DELETE",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Deletes the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.get",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Gets the data policy specified by its resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.getIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:getIamPolicy",
+          "description": "Gets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.list",
+          "httpMethod": "GET",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies",
+          "description": "List all of the data policies in the specified parent project.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.patch",
+          "httpMethod": "PATCH",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}",
+          "description": "Updates the metadata for an existing data policy. The target data policy can be specified by the resource name.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.removeGrantees",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:removeGrantees",
+          "description": "Removes grantees from a data policy. The grantees will be removed from the existing grantees. If the request contains a grantee that does not exist, the grantee will be ignored.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.setIamPolicy",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:setIamPolicy",
+          "description": "Sets the IAM policy for the specified data policy.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
+          "id": "bigquerydatapolicy.projects.locations.dataPolicies.testIamPermissions",
+          "httpMethod": "POST",
+          "path": "v2/projects/{projectsId}/locations/{locationsId}/dataPolicies/{dataPoliciesId}:testIamPermissions",
+          "description": "Returns the caller's permission on the specified data policy resource.",
+          "scopes": [
+            "bigquery",
+            "cloud-platform"
+          ],
+          "isRegional": true
+        },
+        {
           "id": "bigquery.datasets.delete",
           "httpMethod": "DELETE",
           "path": "projects/{projectsId}/datasets/{datasetsId}",
@@ -70199,123 +70309,6 @@
           "scopes": [
             "bigquery",
             "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Gets the specified model resource by model ID. # IAM Permissions Requires the `bigquery.models.getMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models",
-          "description": "Lists all models in the specified dataset. Requires the READER dataset role. After retrieving the list of models, you can get information about a particular model by calling the models.get method. # IAM Permissions Re...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.models.patch",
-          "httpMethod": "PATCH",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/models/{modelsId}",
-          "description": "Patch specific fields in the specified model. # IAM Permissions Requires the `bigquery.models.updateMetadata` permission on the model.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.getServiceAccount",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/serviceAccount",
-          "description": "RPC to get the service account for a project used for interactions with Google Cloud KMS. Requires the `bigquery.jobs.create` permission on the project resource. This permission is required to authorize the retrieval ...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.projects.list",
-          "httpMethod": "GET",
-          "path": "projects",
-          "description": "RPC to list projects to which the user has been granted any project role. Users of this method are encouraged to consider the [Resource Manager](https://cloud.google.com/resource-manager/docs/) API, which provides the...",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.delete",
-          "httpMethod": "DELETE",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Deletes the routine specified by routineId from the dataset. # IAM Permissions Requires the `bigquery.routines.delete` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.get",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}",
-          "description": "Gets the specified routine resource by routine ID. # IAM Permissions Requires the `bigquery.routines.get` permission on the routine.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.getIamPolicy",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines/{routinesId}:getIamPolicy",
-          "description": "Gets the access control policy for a resource. Returns an empty policy if the resource exists and does not have a policy set.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.insert",
-          "httpMethod": "POST",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Creates a new routine in the dataset. # IAM Permissions Requires the `bigquery.routines.create` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "bigquery.routines.list",
-          "httpMethod": "GET",
-          "path": "projects/{projectsId}/datasets/{datasetsId}/routines",
-          "description": "Lists all routines in the specified dataset. Requires the READER dataset role. # IAM Permissions Requires the `bigquery.routines.list` permission on the dataset.",
-          "scopes": [
-            "bigquery",
-            "cloud-platform",
-            "cloud-platform.read-only"
           ],
           "isRegional": false
         }
@@ -121425,135 +121418,6 @@
           "httpMethod": "GET",
           "path": "v1/locations/{locationsId}/policy",
           "description": "Gets the current system policy in the specified location.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        }
-      ]
-    },
-    {
-      "name": "blockchainnodeengine",
-      "service_endpoint": "blockchainnodeengine.googleapis.com",
-      "preferred_version": "v1",
-      "all_versions": [
-        "v1"
-      ],
-      "title": "Blockchain Node Engine API",
-      "description": "",
-      "documentation_link": "https://cloud.google.com/blockchain-node-engine",
-      "root_url": "https://blockchainnodeengine.googleapis.com/",
-      "resources": [
-        "projects"
-      ],
-      "method_count": 11,
-      "regional_method_count": 10,
-      "methods": [
-        {
-          "id": "blockchainnodeengine.projects.locations.blockchainNodes.create",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes",
-          "description": "Creates a new blockchain node in a given project and location.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.blockchainNodes.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
-          "description": "Deletes a single blockchain node.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.blockchainNodes.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
-          "description": "Gets details of a single blockchain node.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.blockchainNodes.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes",
-          "description": "Lists blockchain nodes in a given project and location.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.blockchainNodes.patch",
-          "httpMethod": "PATCH",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/blockchainNodes/{blockchainNodesId}",
-          "description": "Updates the parameters of a single blockchain node.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}",
-          "description": "Gets information about a location.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations",
-          "description": "Lists information about the supported locations for this service. This method lists locations based on the resource scope provided in the ListLocationsRequest.name field: * **Global locations**: If `name` is empty, th...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": false
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.operations.cancel",
-          "httpMethod": "POST",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}:cancel",
-          "description": "Starts asynchronous cancellation on a long-running operation. The server makes a best effort to cancel the operation, but success is not guaranteed. If the server doesn't support this method, it returns `google.rpc.Co...",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.operations.delete",
-          "httpMethod": "DELETE",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
-          "description": "Deletes a long-running operation. This method indicates that the client is no longer interested in the operation result. It does not cancel the operation. If the server doesn't support this method, it returns `google....",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.operations.get",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations/{operationsId}",
-          "description": "Gets the latest state of a long-running operation. Clients can use this method to poll the operation result at intervals as recommended by the API service.",
-          "scopes": [
-            "cloud-platform"
-          ],
-          "isRegional": true
-        },
-        {
-          "id": "blockchainnodeengine.projects.locations.operations.list",
-          "httpMethod": "GET",
-          "path": "v1/projects/{projectsId}/locations/{locationsId}/operations",
-          "description": "Lists operations that match the specified filter in the request. If the server doesn't support this method, it returns `UNIMPLEMENTED`.",
           "scopes": [
             "cloud-platform"
           ],
@@ -185963,14 +185827,6 @@
   },
   "whats_new": [
     {
-      "date": "2026-12-31",
-      "type": "Regional Expansion",
-      "service": "Migration Center",
-      "region_id": "me-central2",
-      "region_name": "Dammam",
-      "details": "Migration Center added to Dammam (me-central2)"
-    },
-    {
       "date": "2026",
       "type": "Region Launch",
       "service": "40 Regional Services",
@@ -186116,6 +185972,16 @@
     }
   ],
   "release_notes": [
+    {
+      "id": "604b88699248",
+      "date": "2026-12-31",
+      "release_type": "Announcement",
+      "product_name": "Apigee",
+      "service_slug": "apigee",
+      "category": "API Management",
+      "summary": "On December 31, 2026, we released an updated version of the Apigee hybrid software, v1.15.15. For information about upgrading, see Upgrading Apigee hybrid to v1.15.15 . For information about new installations, see The big picture . Note: This is a patch releas\u2026",
+      "url": "https://docs.cloud.google.com/release-notes#December_31_2026"
+    },
     {
       "id": "aa9326b0175a",
       "date": "2026-12-30",
@@ -186405,16 +186271,6 @@
       "category": "Storage & Databases",
       "summary": "Database Center supports Memorystore for Valkey ( Preview ) with the following capabilities: Resource inventory monitoring, including filtering your Memorystore for Valkey resources by operational mode Performance metrics monitoring Gemini chat assistance Data\u2026",
       "url": "https://docs.cloud.google.com/release-notes#November_27_2026"
-    },
-    {
-      "id": "37ef159050c2",
-      "date": "2026-11-26",
-      "release_type": "Feature",
-      "product_name": "Gemini",
-      "service_slug": "",
-      "category": "Google Cloud Platform",
-      "summary": "Various bug fixes and minor product enhancements. Agentic upgrade check is available in Managed Airflow. Before upgrading your environment, you can run an upgrade check in the Google Cloud console to ask Managed Airflow Agent what changes your DAGs require to\u2026",
-      "url": "https://docs.cloud.google.com/release-notes#November_26_2026"
     }
   ]
 }
