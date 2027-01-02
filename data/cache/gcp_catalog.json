@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2027-01-01 14:01:41 UTC",
-    "generated_epoch": 1798812102,
+    "generated_at": "2027-01-02 12:43:14 UTC",
+    "generated_epoch": 1798893794,
     "ttl_seconds": 86400,
     "refresh_policy": "Daily (24h Cache TTL with Exponential Backoff & Per-API Checkpointing)",
     "served_from_cache": false,
-    "harvest_duration_seconds": 98.37,
+    "harvest_duration_seconds": 100.1,
     "fetcher_stats": {
       "network_requests": 224,
       "cache_hits": 0,
@@ -25615,6 +25615,21 @@
           ]
         },
         {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigqueryconnection",
           "service_endpoint": "bigqueryconnection.googleapis.com",
           "preferred_version": "v1",
@@ -25629,29 +25644,14 @@
           "resources": [
             "projects"
           ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
-        "bigqueryconnection.googleapis.com",
-        "bigqueryreservation.googleapis.com"
+        "bigqueryreservation.googleapis.com",
+        "bigqueryconnection.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -26457,6 +26457,21 @@
           ]
         },
         {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigqueryconnection",
           "service_endpoint": "bigqueryconnection.googleapis.com",
           "preferred_version": "v1",
@@ -26468,21 +26483,6 @@
           "documentation_link": "https://cloud.google.com/bigquery/docs/connections-api-intro",
           "method_count": 8,
           "regional_method_count": 8,
-          "resources": [
-            "projects"
-          ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
           "resources": [
             "projects"
           ]
@@ -26518,8 +26518,8 @@
         "analyticshub.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
-        "bigqueryconnection.googleapis.com",
         "bigqueryreservation.googleapis.com",
+        "bigqueryconnection.googleapis.com",
         "storage.googleapis.com"
       ],
       "total_api_methods": 220,
@@ -43131,22 +43131,6 @@
           ]
         },
         {
-          "name": "iamcredentials",
-          "service_endpoint": "iamcredentials.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "IAM Service Account Credentials API",
-          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
-          "method_count": 7,
-          "regional_method_count": 2,
-          "resources": [
-            "locations",
-            "projects"
-          ]
-        },
-        {
           "name": "iam",
           "service_endpoint": "iam.googleapis.com",
           "preferred_version": "v2",
@@ -43161,6 +43145,22 @@
           "regional_method_count": 0,
           "resources": [
             "policies"
+          ]
+        },
+        {
+          "name": "iamcredentials",
+          "service_endpoint": "iamcredentials.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "IAM Service Account Credentials API",
+          "documentation_link": "https://cloud.google.com/iam/docs/creating-short-lived-service-account-credentials",
+          "method_count": 7,
+          "regional_method_count": 2,
+          "resources": [
+            "locations",
+            "projects"
           ]
         },
         {
@@ -43224,8 +43224,8 @@
         "agentidentitycredentials.googleapis.com",
         "agentidentity.googleapis.com",
         "ces.googleapis.com",
-        "iamcredentials.googleapis.com",
         "iam.googleapis.com",
+        "iamcredentials.googleapis.com",
         "policysimulator.googleapis.com",
         "policytroubleshooter.googleapis.com",
         "sts.googleapis.com"
@@ -69592,6 +69592,21 @@
           ]
         },
         {
+          "name": "bigqueryreservation",
+          "service_endpoint": "bigqueryreservation.googleapis.com",
+          "preferred_version": "v1",
+          "all_versions": [
+            "v1"
+          ],
+          "title": "BigQuery Reservation API",
+          "documentation_link": "https://cloud.google.com/bigquery/",
+          "method_count": 34,
+          "regional_method_count": 34,
+          "resources": [
+            "projects"
+          ]
+        },
+        {
           "name": "bigqueryconnection",
           "service_endpoint": "bigqueryconnection.googleapis.com",
           "preferred_version": "v1",
@@ -69606,29 +69621,14 @@
           "resources": [
             "projects"
           ]
-        },
-        {
-          "name": "bigqueryreservation",
-          "service_endpoint": "bigqueryreservation.googleapis.com",
-          "preferred_version": "v1",
-          "all_versions": [
-            "v1"
-          ],
-          "title": "BigQuery Reservation API",
-          "documentation_link": "https://cloud.google.com/bigquery/",
-          "method_count": 34,
-          "regional_method_count": 34,
-          "resources": [
-            "projects"
-          ]
         }
       ],
       "api_names": [
         "analyticshub.googleapis.com",
         "bigquerydatapolicy.googleapis.com",
         "bigquery.googleapis.com",
-        "bigqueryconnection.googleapis.com",
-        "bigqueryreservation.googleapis.com"
+        "bigqueryreservation.googleapis.com",
+        "bigqueryconnection.googleapis.com"
       ],
       "total_api_methods": 134,
       "resources": [
@@ -185973,6 +185973,16 @@
   ],
   "release_notes": [
     {
+      "id": "e287752f4d1e",
+      "date": "2027-01-01",
+      "release_type": "Announcement",
+      "product_name": "Cloud SQL",
+      "service_slug": "cloud-sql",
+      "category": "Storage & Databases",
+      "summary": "All Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended support. Important: Extended support is a paid service and is in addition to the current cost of your instance. Starting on January 1, 2027, all Cloud SQL for MySQL 8.0 instances enro\u2026",
+      "url": "https://docs.cloud.google.com/release-notes#January_01_2027"
+    },
+    {
       "id": "604b88699248",
       "date": "2026-12-31",
       "release_type": "Announcement",
@@ -186261,16 +186271,6 @@
       "category": "Google Cloud Platform",
       "summary": "Installed latest packages from upstream dependencies. The Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value. Updated the Antigravi\u2026",
       "url": "https://docs.cloud.google.com/release-notes#November_30_2026"
-    },
-    {
-      "id": "a4b2fb9c978c",
-      "date": "2026-11-27",
-      "release_type": "Feature",
-      "product_name": "Memorystore for Valkey",
-      "service_slug": "memorystore-for-valkey",
-      "category": "Storage & Databases",
-      "summary": "Database Center supports Memorystore for Valkey ( Preview ) with the following capabilities: Resource inventory monitoring, including filtering your Memorystore for Valkey resources by operational mode Performance metrics monitoring Gemini chat assistance Data\u2026",
-      "url": "https://docs.cloud.google.com/release-notes#November_27_2026"
     }
   ]
 }
